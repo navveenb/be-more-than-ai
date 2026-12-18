@@ -2,7 +2,7 @@
 
 Free worksheets, lesson guides, quizzes and assignments for the course, organised section by section. The course is based on my book *Be More Than AI: Be the Reason AI Isn't Enough*.
 
-**Watch the course:** [YouTube members playlist](https://www.youtube.com/playlist?list=PLVIyGUhy8IfA) · [Join the channel](https://www.youtube.com/channel/UCYQbb1gES11lOdH_Hy0qY-g/join) · [Udemy](https://www.udemy.com/course/be-more-than-ai-human-skills-to-ai-proof-your-career/)
+**Watch the course:** [YouTube members playlist](https://www.youtube.com/playlist?list=PLVIyGUhy8IfA) · [Join the channel](https://www.youtube.com/channel/UCYQbb1gES11lOdH_Hy0qY-g/join) (pick the **Be More Than AI Course** level) · [Udemy](https://www.udemy.com/course/be-more-than-ai-human-skills-to-ai-proof-your-career/)
 
 ## What the course is about
 
