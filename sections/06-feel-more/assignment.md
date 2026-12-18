@@ -25,6 +25,6 @@ A worked example answer for each question, using the Kestrel case, is in the ful
 
 ---
 
-**Watch the lessons:** [Course playlist on YouTube](https://www.youtube.com/playlist?list=PLVIyGUhy8IfA) (members only: [join the channel](https://www.youtube.com/channel/UCYQbb1gES11lOdH_Hy0qY-g/join) and pick the **Be More Than AI Course** level) or [take the course on Udemy](https://www.udemy.com/course/be-more-than-ai-human-skills-to-ai-proof-your-career/).
+**Watch the lessons:** [Course playlist on YouTube](https://www.youtube.com/playlist?list=PLVIyGUhy8IfA) (members only: on the [Join page](https://www.youtube.com/channel/UCYQbb1gES11lOdH_Hy0qY-g/join), choose the **Be More Than AI Course** level, not Membership Videos) or [take the course on Udemy](https://www.udemy.com/course/be-more-than-ai-human-skills-to-ai-proof-your-career/).
 
 [Back to the course overview](../../README.md)
