@@ -7,7 +7,7 @@ Free worksheets, lesson guides, quizzes and assignments for the course, organise
 The lesson videos are members-only on YouTube. To watch them:
 
 1. Open the channel's [Join page](https://www.youtube.com/channel/UCYQbb1gES11lOdH_Hy0qY-g/join).
-2. You'll see two membership levels. Choose **Be More Than AI Course**. The other level, **Membership Videos**, does **not** include this course.
+2. Choose the **AI & Career Masterclass** level. That's the one that includes this course.
 3. Once you've joined, watch the lessons in order in the [course playlist](https://www.youtube.com/playlist?list=PLVIyGUhy8IfA).
 
 Prefer Udemy? The same course is also on [Udemy](https://www.udemy.com/course/be-more-than-ai-human-skills-to-ai-proof-your-career/).
